@@ -25,4 +25,9 @@ public class House extends FixedAsset {
     public int getBedrooms() {
         return bedrooms;
     }
+
+    @Override
+    public String toString() {
+        return String.format("House -%n ~ Year Built: %d%n~ Square Feet: %d%n ~ Number of Bedrooms: %d%n", getYearBuilt(), getSquareFeet(), getBedrooms());
+    }
 }

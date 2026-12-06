@@ -22,4 +22,9 @@ public class CreditCard extends Account {
     public BigDecimal getValue() {
         return getBalance().negate();
     }
+
+    @Override
+    public String toString() {
+        return String.format("Credit Card -%n~ Account Number: %d%n~ Balance: %f%n", getAccountNumber(), getBalance());
+    }
 }

@@ -16,4 +16,9 @@ public class BankAccount extends Account {
     public void withdraw(BigDecimal amount) {
         setBalance(getBalance().subtract(amount).setScale(2, RoundingMode.HALF_UP));
     }
+
+    @Override
+    public String toString() {
+        return String.format("Bank Account -%n~ Account Number: %d%n~ Balance: %.2f%n", getAccountNumber(), getBalance());
+    }
 }

@@ -19,4 +19,9 @@ public abstract class FixedAsset implements Valuable {
     public BigDecimal getValue() {
         return marketValue;
     }
+
+    @Override
+    public String toString() {
+        return String.format("Fixed Asset -%n");
+    }
 }

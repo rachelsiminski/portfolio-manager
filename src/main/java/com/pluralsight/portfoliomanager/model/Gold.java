@@ -13,4 +13,9 @@ public class Gold extends FixedAsset {
     public double getWeight() {
         return weight;
     }
+
+    @Override
+    public String toString() {
+        return String.format("Gold -%n~ Weight: %f%n~ Market Value: %.2f%n", getWeight(), getValue());
+    }
 }

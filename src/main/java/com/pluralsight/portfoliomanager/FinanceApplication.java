@@ -39,5 +39,16 @@ public class FinanceApplication {
             System.out.println(asset.getValue());
         }
         System.out.println(portfolio.getValue());
+
+        Valuable house1 = new House("Polly", new BigDecimal("150000.00"), 1999, 1500, 3);
+        Valuable jewelry1 = new Jewelry("Polly", new BigDecimal("1000000.00"), 13);
+        Valuable creditCard1 = new CreditCard(1234, "Polly", new BigDecimal("1300"));
+
+        Portfolio pollyPortfolio = new Portfolio("Polly's Pocket", "Polly");
+        pollyPortfolio.add(house1);
+        pollyPortfolio.add(jewelry1);
+        pollyPortfolio.add(creditCard1);
+        System.out.println("Polly's least valuable asset: " + pollyPortfolio.getLeastValuable().toString());
+        System.out.println("Polly's most valuable asset: " + pollyPortfolio.getMostValuable().toString());
     }
 }

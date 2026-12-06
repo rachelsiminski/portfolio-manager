@@ -33,4 +33,9 @@ public abstract class Account implements Valuable {
     public BigDecimal getValue() {
         return balance;
     }
+
+    @Override
+    public String toString() {
+        return String.format("Account -%n");
+    }
 }
