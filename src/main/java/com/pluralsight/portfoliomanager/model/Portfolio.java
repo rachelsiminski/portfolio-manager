@@ -40,10 +40,10 @@ public class Portfolio {
         assets.add(valuable);
     }
 
-    public double getValue() {
-        double sum = 0;
+    public BigDecimal getValue() {
+        BigDecimal sum = BigDecimal.ZERO;
         for (Valuable asset : assets) {
-            sum += asset.getValue().doubleValue();
+            sum = sum.add(asset.getValue());
         }
         return sum;
     }
