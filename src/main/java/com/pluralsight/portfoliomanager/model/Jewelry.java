@@ -16,6 +16,6 @@ public class Jewelry extends FixedAsset {
 
     @Override
     public String toString() {
-        return String.format("Jewelry -%n~ Karats: %f%n~ Market Value: %.2f%n");
+        return String.format("Jewelry -%n~ Karats: %f%n~ Market Value: %.2f%n", getKarat(), getValue());
     }
 }
