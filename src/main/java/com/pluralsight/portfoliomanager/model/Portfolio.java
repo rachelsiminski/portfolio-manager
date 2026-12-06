@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
-public class Portfolio {
+public class Portfolio implements Valuable{
     private String name;
     private String owner;
     private List<Valuable> assets;
@@ -40,6 +40,7 @@ public class Portfolio {
         assets.add(valuable);
     }
 
+    @Override
     public BigDecimal getValue() {
         BigDecimal sum = BigDecimal.ZERO;
         for (Valuable asset : assets) {
